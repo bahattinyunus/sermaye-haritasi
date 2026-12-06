@@ -329,3 +329,7 @@ Bugün listedeki milyarderlerin sahip olduğu güç, antik çağ imparatorların
 
 Bu repo, o "hayal edilemeyen" gücün röntgenidir. Kodlara ve rakamlara iyi bakın; çünkü geleceğin efendileri orada yazılı.
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
